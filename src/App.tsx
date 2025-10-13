@@ -1,4 +1,6 @@
 import { useState } from 'react';
+
+// @ts-ignore
 import './index.css';
 import MyStocks from './components/MyStocks';
 
