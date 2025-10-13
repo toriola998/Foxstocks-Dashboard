@@ -1,13 +1,14 @@
 import { useState } from 'react';
 import './index.css';
+import MyStocks from './components/MyStocks';
 
 function App() {
   const [count, setCount] = useState(0);
 
   return (
     <>
-      <div>
-        <h1>Hello World</h1>
+      <div className="bg-grey-1 min-h-screen">
+        <MyStocks />
       </div>
     </>
   );
